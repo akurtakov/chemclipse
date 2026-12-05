@@ -81,6 +81,10 @@
          version="0.0.0"/>
 
    <plugin
+         id="org.eclipse.e4.ui.views.properties"
+         version="0.0.0"/>
+
+   <plugin
          id="org.eclipse.chemclipse.logging"
          version="0.0.0"/>
 

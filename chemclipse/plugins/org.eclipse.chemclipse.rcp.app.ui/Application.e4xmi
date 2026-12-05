@@ -42,9 +42,20 @@
         <children xsi:type="menu:HandledMenuItem" xmi:id="_h0BcRzLzEeKMEOdllHiEaA" elementId="org.eclipse.chemclipse.rcp.app.ui.menu.item.about" label="%About" iconURI="platform:/plugin/org.eclipse.jface/icons/full/message_info.svg" tooltip="Show versions and licenses" command="_h0A1RDLzEeKMEOdllHiEaA"/>
       </children>
     </mainMenu>
-    <sharedElements xsi:type="basic:Part" xmi:id="_twQ-EEjnEeKCXsBuXeeyZA" elementId="org.eclipse.ui.views.PropertySheet" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Property Sheet" iconURI="platform:/plugin/org.eclipse.ui.views/icons/full/eview16/prop_ps.svg">
+    <sharedElements xsi:type="basic:Part" xmi:id="_AoVbtn_nSsO6OtbFP_M14g" elementId="org.eclipse.e4.ui.views.properties.PropertySheet" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.PropertySheet" label="Properties" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/eview16/prop_ps.svg" closeable="true">
       <tags>View</tags>
       <tags>categoryTag:General</tags>
+      <menus xmi:id="_UEIFuE_IR3iK41fnRALHgQ" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.menu">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+        <children xsi:type="menu:DirectMenuItem" xmi:id="_V3YvZSTXSFCiBXQxWZ6PcA" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.configureColumns" label="Configure Columns..." contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.ConfigureColumnsHandler"/>
+      </menus>
+      <toolbar xmi:id="_YxuibYXsRCWzEFNXebP3_A" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.toolbar">
+        <children xsi:type="menu:DirectToolItem" xmi:id="_dzL26IUGSlelOda8Aq1H2A" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.categories" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/elcl16/tree_mode.svg" tooltip="Show Categories" type="Check" selected="true" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.ShowCategoriesHandler"/>
+        <children xsi:type="menu:DirectToolItem" xmi:id="__1xydqHCTyOJzj3774h9Nw" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.advanced" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/elcl16/filter_ps.svg" tooltip="Show Advanced Properties" type="Check" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.ShowAdvancedHandler"/>
+        <children xsi:type="menu:DirectToolItem" xmi:id="_uQIzNzSVQE6lHtEECn3m_Q" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.restoreDefault" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/elcl16/defaults_ps.svg" tooltip="Restore Default Value" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.RestoreDefaultHandler"/>
+        <children xsi:type="menu:DirectToolItem" xmi:id="_jK_sMxfLQnGZvUEbnzISkA" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.pin" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/etool16/pin_editor.svg" tooltip="Pin to Selection" type="Check" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.PinHandler"/>
+      </toolbar>
     </sharedElements>
     <sharedElements xsi:type="advanced:Area" xmi:id="_Jqg8MEnJEeKP49-EnXatSw" elementId="org.eclipse.chemclipse.rcp.app.ui.editor" selectedElement="_N2AsQEnJEeKP49-EnXatSw" label="">
       <children xsi:type="basic:PartStack" xmi:id="_N2AsQEnJEeKP49-EnXatSw" elementId="org.eclipse.e4.primaryDataStack">
@@ -53,15 +64,6 @@
         <tags>EditorStack</tags>
         <tags>NoAutoCollapse</tags>
       </children>
-    </sharedElements>
-    <sharedElements xsi:type="basic:Part" xmi:id="_FpFY0H9YEeKoCe-SGRyJ_w" elementId="org.eclipse.ui.views.PropertySheet" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Properties" iconURI="platform:/plugin/org.eclipse.ui.views//icons/full/eview16/prop_ps.svg" closeable="true">
-      <tags>View</tags>
-      <tags>categoryTag:General</tags>
-      <menus xmi:id="_Q1OhIH9YEeKoCe-SGRyJ_w" elementId="org.eclipse.ui.views.PropertySheet">
-        <tags>ViewMenu</tags>
-        <tags>menuContribution:menu</tags>
-      </menus>
-      <toolbar xmi:id="_JJI_MH9YEeKoCe-SGRyJ_w" elementId="org.eclipse.ui.views.PropertySheet"/>
     </sharedElements>
     <sharedElements xsi:type="basic:Part" xmi:id="_KwDYQI1yEeKgaYcpx_IhbQ" elementId="org.eclipse.ui.internal.introview" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView" label="Welcome" iconURI="platform:/plugin/org.eclipse.ui/icons/full/eview16/defaultview_misc.svg" closeable="true">
       <persistedState key="memento" value="&amp;lt;?xml version=&amp;quot;1.0&amp;quot; encoding=&amp;quot;UTF-8&amp;quot;?>&amp;#xD;&amp;#xA;&amp;lt;view>&amp;#xD;&amp;#xA;&amp;lt;presentation currentPage=&amp;quot;root&amp;quot; restore=&amp;quot;true&amp;quot;/>&amp;#xD;&amp;#xA;&amp;lt;standbyPart/>&amp;#xD;&amp;#xA;&amp;lt;/view>"/>

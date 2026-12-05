@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Example model fragment for the Eclipse 4 Properties view. Copy it into the
+  application and set parentElementId to the id of the part stack that should
+  hold the view.
+-->
+<fragment:ModelFragments xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:basic="http://www.eclipse.org/ui/2010/UIModel/application/ui/basic" xmlns:fragment="http://www.eclipse.org/ui/2010/UIModel/fragment" xmlns:menu="http://www.eclipse.org/ui/2010/UIModel/application/ui/menu" xmi:id="_WD2bj3tVQxKCEvc76azrAw">
+  <fragments xsi:type="fragment:StringModelFragment" xmi:id="_Nvh2TLrnQjSRjqBeuyKNMQ" featurename="children" parentElementId="org.eclipse.e4.ui.views.properties.examples.partstack">
+    <elements xsi:type="basic:Part" xmi:id="_ywwhNF_7QoK8VBZ6wmoAPw" elementId="org.eclipse.e4.ui.views.properties.PropertySheet" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.PropertySheet" label="Properties" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/eview16/prop_ps.svg" closeable="true">
+      <tags>View</tags>
+      <tags>categoryTag:General</tags>
+      <menus xmi:id="_8OU8eaMaSn-g3PD2XQGIbQ" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.menu">
+        <tags>ViewMenu</tags>
+        <tags>menuContribution:menu</tags>
+        <children xsi:type="menu:DirectMenuItem" xmi:id="__zemGZAxTRyRbYGDtASi6w" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.configureColumns" label="Configure Columns..." contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.ConfigureColumnsHandler"/>
+      </menus>
+      <toolbar xmi:id="_PuwfWjeeRZemsFTMB89rWQ" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.toolbar">
+        <children xsi:type="menu:DirectToolItem" xmi:id="_FiGyhxMjThu9IzL2eEjJTQ" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.categories" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/elcl16/tree_mode.svg" tooltip="Show Categories" type="Check" selected="true" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.ShowCategoriesHandler"/>
+        <children xsi:type="menu:DirectToolItem" xmi:id="_A6FqqFWTRUG1r8qlLV3MiA" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.advanced" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/elcl16/filter_ps.svg" tooltip="Show Advanced Properties" type="Check" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.ShowAdvancedHandler"/>
+        <children xsi:type="menu:DirectToolItem" xmi:id="_7QcOCxyFS2iVFUmk57s5sA" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.restoreDefault" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/elcl16/defaults_ps.svg" tooltip="Restore Default Value" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.RestoreDefaultHandler"/>
+        <children xsi:type="menu:DirectToolItem" xmi:id="_VnOPTk4fTQ2pWx7xfHMarg" elementId="org.eclipse.e4.ui.views.properties.PropertySheet.pin" iconURI="platform:/plugin/org.eclipse.e4.ui.views.properties/icons/full/etool16/pin_editor.svg" tooltip="Pin to Selection" type="Check" contributionURI="bundleclass://org.eclipse.e4.ui.views.properties/org.eclipse.e4.ui.views.properties.PinHandler"/>
+      </toolbar>
+    </elements>
+  </fragments>
+</fragment:ModelFragments>
